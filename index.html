@@ -7,10 +7,13 @@
 <meta name="description" content="Advogado especialista em inventário e herança: inventário em cartório (extrajudicial) e judicial, partilha de bens e imóveis herdados. Escritórios em Franca, São José do Rio Preto e São Joaquim da Barra. Atendimento presencial e online.">
 <meta name="theme-color" content="#11193B">
 <link rel="canonical" href="https://inventario.danielnaldi.com.br/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="fonts/sora.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/manrope.woff2" crossorigin>
+<link rel="preload" as="image" href="img/bg-building-m.webp" media="(max-width:899px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/bg-building.webp" media="(min-width:900px)" fetchpriority="high">
 <link rel="preload" as="image" href="img/photo-daniel.webp">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -19,6 +22,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-NQQP34N3');</script>
 <!-- End Google Tag Manager -->
 <style>
+@font-face{font-family:Sora;font-style:normal;font-display:swap;font-weight:100 800;src:url(fonts/sora.woff2) format('woff2-variations'),url(fonts/sora.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Manrope;font-style:normal;font-display:swap;font-weight:200 800;src:url(fonts/manrope.woff2) format('woff2-variations'),url(fonts/manrope.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 :root{--navy:#11193B;--navy2:#18224d;--gold:#B79452;--gold2:#d4b47a;--ink:#242A32;--muted:#5b6472;--bg:#FBFCFD;--soft:#F2F5F8;--line:#e3e7ee;--wa:#22b35b;--wa2:#1a9a4d}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:110px}
@@ -57,7 +62,8 @@ nav.menu a:hover{color:#fff}
 .subnav a{text-decoration:none;color:#cfd6e6}
 /* hero */
 .hero{position:relative;color:#fff;background:var(--navy);overflow:hidden}
-.hero:before{content:"";position:absolute;inset:0;background:url(img/bg-building.webp) center/cover no-repeat;opacity:.16}
+.hero:before{content:"";position:absolute;inset:0;background:url(img/bg-building-m.webp) center/cover no-repeat;opacity:.16}
+@media(min-width:900px){.hero:before{background-image:url(img/bg-building.webp)}}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,25,59,.55),var(--navy) 92%)}
 .hero .wrap{position:relative;z-index:1;padding-top:44px;padding-bottom:56px}
 .hero-grid{display:grid;gap:34px;align-items:center}
